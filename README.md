@@ -30,8 +30,12 @@ Page cleanup will be introduced as an opt-in, host-specific transformation layer
 
 ## Build
 
-Open the repository in Android Studio with JDK 17 and an Android SDK containing API 36, then run:
+Open the repository in Android Studio with JDK 17 and an Android SDK containing API 36, then sync Gradle and run the `application` configuration.
+
+If Gradle is installed locally, build with:
 
 ```bash
-./gradlew :application:assembleDebug
+gradle :application:assembleDebug
 ```
+
+A Gradle wrapper will be added as part of the build-tooling setup.
